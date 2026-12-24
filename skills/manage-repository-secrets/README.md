@@ -90,4 +90,4 @@ After successful execution:
 
 ## License
 
-MIT License - see [LICENSE](./LICENSE) file for details.
+[MITNC-1.1](./LICENSE).

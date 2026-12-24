@@ -95,4 +95,4 @@ node --test skills/tweak-pi-sandbox-rules/scripts/helpers.test.mjs
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
+[MITNC-1.1](./LICENSE).

@@ -82,4 +82,4 @@ Run `/create-ticket <title or description>` to create a ticket. The skill will:
 
 ## License
 
-MIT License - see [LICENSE](./LICENSE) for details.
+MITNC-1.1 - see [LICENSE](./LICENSE) for details.

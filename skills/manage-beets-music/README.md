@@ -51,4 +51,4 @@ The workflow reads the configured Beets library directory, previews conversions,
 
 ## License
 
-[MIT](./LICENSE)
+[MITNC-1.1](./LICENSE)

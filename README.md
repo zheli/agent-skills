@@ -68,4 +68,4 @@ npx skills add https://github.com/zheli/agent-skills
 
 ## License
 
-See [LICENSE](./LICENSE) file for details.
+Original material in this repository is licensed under [MITNC-1.1](./LICENSE), using the [MIT + No Capture license](https://github.com/zheli/mitnc). Third-party material retains its existing terms: [the GitHub Multi-Token fork](./plugins/github-multi/LICENSE) and the upstream material used by [Code Review](./skills/code-review/LICENSE.upstream) and [Simplified Technical English](./skills/simplified-technical-english/LICENSE.upstream) retain their MIT notices.

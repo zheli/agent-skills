@@ -75,4 +75,4 @@ the ticket id. Ticket history belongs in the commit message.
 
 ## License
 
-MIT License. See [LICENSE](./LICENSE).
+[MITNC-1.1](./LICENSE).

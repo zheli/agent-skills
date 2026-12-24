@@ -120,4 +120,4 @@ After the reviewer subagent returns:
 
 ## License
 
-MIT License — see [LICENSE](./LICENSE) for details.
+Original material is licensed under [MITNC-1.1](./LICENSE). Material adapted from Superpowers retains its [upstream MIT license](./LICENSE.upstream).

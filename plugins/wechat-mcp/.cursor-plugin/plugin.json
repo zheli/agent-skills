@@ -11,7 +11,7 @@
   },
   "homepage": "https://github.com/zheli/agent-skills/tree/main/plugins/wechat-mcp",
   "repository": "https://github.com/zheli/agent-skills",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.1",
   "logo": "assets/logo.svg",
   "keywords": [
     "wechat",

@@ -78,4 +78,4 @@ Spec: ASD-STE100 Simplified Technical English (Issue 9), free at https://asd-ste
 
 ## License
 
-See the [LICENSE](./LICENSE) file. MIT.
+Original material is licensed under [MITNC-1.1](./LICENSE). The adapted upstream source code retains its [MIT license](./LICENSE.upstream).

@@ -72,4 +72,4 @@ The bundled rule `wechat-mcp-usage` guides fetch-before-reply behavior and natur
 
 ## License
 
-MIT. Plugin packaging by zheli; runtime server is [BiboyQG/WeChat-MCP](https://github.com/BiboyQG/WeChat-MCP) (`wechat-mcp-server` on PyPI). See [LICENSE](./LICENSE).
+Plugin packaging by zheli is licensed under [MITNC-1.1](./LICENSE). The separate runtime server is [BiboyQG/WeChat-MCP](https://github.com/BiboyQG/WeChat-MCP) (`wechat-mcp-server` on PyPI) and retains its own license.

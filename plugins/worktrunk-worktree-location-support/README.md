@@ -111,4 +111,4 @@ Disabling leaves existing worktrees in place and restores Paseo's normal placeme
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
+[MITNC-1.1](./LICENSE).

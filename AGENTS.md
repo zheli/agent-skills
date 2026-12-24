@@ -16,10 +16,10 @@ This is a collection of Agent Skills for infrastructure and deployment tasks. Sk
 │   └── {skill-name}/               # Each skill in its own directory
 │       ├── SKILL.md                # Main skill file with YAML frontmatter
 │       ├── README.md               # User-facing documentation
-│       └── LICENSE                 # MIT license (required)
+│       └── LICENSE                 # License (required)
 ├── plugins/                        # Cursor/Claude Code plugins
 ├── README.md                       # Root documentation
-└── LICENSE                         # MIT license
+└── LICENSE                         # MITNC-1.1 license
 ```
 
 ## Build/Lint/Test Commands
@@ -223,4 +223,4 @@ Before committing a new skill:
 
 ## License
 
-All skills must be licensed under MIT License (see repository LICENSE file).
+License original skill material under MITNC-1.1 using the repository [LICENSE](./LICENSE). Preserve applicable third-party license terms and notices for any reused material.
