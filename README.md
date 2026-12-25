@@ -1,6 +1,6 @@
 # Agent Skills Collection
 
-A collection of reusable Claude Code Skills for infrastructure, deployment, and development workflow tasks.
+A collection of reusable agent skills for infrastructure, deployment, development, and local workflows.
 
 ## Available Skills
 
@@ -38,6 +38,10 @@ A collection of reusable Claude Code Skills for infrastructure, deployment, and 
 - **[Simplified Technical English](./skills/simplified-technical-english/)** - Rewrite prose (docs, READMEs, PR descriptions, error messages) into ASD-STE100 Simplified Technical English to remove "AI slop", with a deterministic linter that scores violations per 100 words.
 - **[Comment Why, Not How](./skills/comment-why-not-how/)** - Rewrite code comments and doc comments in any language into one causal sentence that states why, not what the next line already shows.
 
+### Music Library
+
+- **[Manage Beets Music](./skills/manage-beets-music/)** - Import selected local tracks, fix metadata, convert to Apple Lossless beside the originals, embed cover art, and remove tracks from Beets.
+
 ## Cursor Plugins
 
 - **[GitHub Multi-Token](./plugins/github-multi/)** - Fork of Cursor's GitHub MCP plugin with separate work and personal PATs (`github-work` / `github-personal`).
@@ -64,4 +68,4 @@ npx skills add https://github.com/zheli/agent-skills
 
 ## License
 
-See [LICENSE](./LICENSE) file for details.
+Original material in this repository is licensed under [MITNC-1.1](./LICENSE), using the [MIT + No Capture license](https://github.com/zheli/mitnc). Third-party material retains its existing terms: [the GitHub Multi-Token fork](./plugins/github-multi/LICENSE) and the upstream material used by [Code Review](./skills/code-review/LICENSE.upstream) and [Simplified Technical English](./skills/simplified-technical-english/LICENSE.upstream) retain their MIT notices.
