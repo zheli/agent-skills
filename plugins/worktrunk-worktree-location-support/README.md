@@ -49,27 +49,27 @@ overrides. Other variables (such as `owner` and `remote_repo`), filters (such as
 ## Setup
 
 Requires Paseo 0.14.0-beta.1 or newer with plugins enabled on the target daemon.
-Git installs require npm on the daemon's PATH. The manifest preparation step runs
-`npm ci --omit=dev --ignore-scripts` to install the locked `smol-toml` runtime
-dependency before Paseo compiles the plugin. Local directory installs should run
-`npm ci` in the plugin directory before installing or reloading.
-
 Development checks require Node.js 24 or newer and npm.
 
 1. If your template creates nested worktrees, ignore their parent directory in
    each repository. For `.worktrees/`, add it to `.gitignore` or
    `.git/info/exclude` and verify with `git check-ignore .worktrees/example`.
-2. From this plugin directory, install dependencies and validate:
+2. Install from the Paseo plugin registry or npm:
+
+   ```bash
+   paseo plugin add zheli/worktrunk-worktree-location-support
+   # or directly from npm:
+   paseo plugin add npm:@zheli/worktrunk-worktree-location-support
+   paseo plugin ls
+   ```
+
+   For local development from this directory, install dependencies, validate, and
+   install by absolute path:
 
    ```bash
    npm ci
    npm run typecheck
    npm test
-   ```
-
-3. Install using the plugin's absolute directory path:
-
-   ```bash
    paseo plugin install "$PWD"
    paseo plugin ls
    ```

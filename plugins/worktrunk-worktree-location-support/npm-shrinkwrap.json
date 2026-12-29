@@ -1,12 +1,13 @@
 {
-  "name": "worktrunk-worktree-location-support",
+  "name": "@zheli/worktrunk-worktree-location-support",
   "version": "1.0.0",
   "lockfileVersion": 3,
   "requires": true,
   "packages": {
     "": {
-      "name": "worktrunk-worktree-location-support",
+      "name": "@zheli/worktrunk-worktree-location-support",
       "version": "1.0.0",
+      "license": "SEE LICENSE IN LICENSE",
       "dependencies": {
         "smol-toml": "^1.9.1"
       },

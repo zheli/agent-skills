@@ -1,0 +1,70 @@
+name: Publish Worktrunk Paseo Plugin
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "plugins/worktrunk-worktree-location-support/**"
+      - ".github/workflows/publish-worktrunk-paseo-plugin.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: publish-worktrunk-paseo-plugin
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: plugins/worktrunk-worktree-location-support
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Verify shrinkwrap exists
+        run: test -f npm-shrinkwrap.json
+
+      - name: Install dependencies and validate
+        run: |
+          npm ci --ignore-scripts
+          npm run typecheck
+          npm test
+
+      - name: Check whether version is already published
+        id: version_check
+        run: |
+          PKG=$(node -p 'require("./package.json").name')
+          VER=$(node -p 'require("./package.json").version')
+          echo "package=$PKG" >> "$GITHUB_OUTPUT"
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+          if npm view "${PKG}@${VER}" version >/dev/null 2>&1; then
+            echo "published=true" >> "$GITHUB_OUTPUT"
+            echo "${PKG}@${VER} is already published on npm; skipping publish."
+          else
+            echo "published=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify package contents
+        if: steps.version_check.outputs.published != 'true'
+        run: npm pack --dry-run --ignore-scripts
+
+      - name: Publish to npm
+        if: steps.version_check.outputs.published != 'true'
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -n "$NPM_TOKEN" ]; then
+            npm config set //registry.npmjs.org/:_authToken "$NPM_TOKEN"
+          fi
+          npm publish --provenance --access public --ignore-scripts
