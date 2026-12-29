@@ -1,5 +1,7 @@
 {
   "id": "worktrunk-worktree-location-support",
+  "name": "Worktrunk Worktree Location Support",
+  "description": "Use Worktrunk worktree-path templates for new Paseo worktrees and reuse existing branch worktrees.",
   "build": [["npm", "ci", "--omit=dev", "--ignore-scripts"]],
   "requirements": {
     "paseo": ">=0.14.0-beta.1"
